@@ -1,0 +1,16 @@
+# dependencies
+node_modules/
+
+# Next.js build output (dev and prod use separate folders)
+.next/
+.next-dev/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+# local tooling / OS
+.claude/
+.DS_Store
+Thumbs.db
+*.log
+.env*

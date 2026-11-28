@@ -1,0 +1,23 @@
+{
+  "name": "brew-and-bloom",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "next dev -p 5174",
+    "build": "next build",
+    "start": "npx serve out -l 5174"
+  },
+  "dependencies": {
+    "lenis": "^1.1.13",
+    "motion": "^12.0.0",
+    "next": "^15.1.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.6.0"
+  }
+}
