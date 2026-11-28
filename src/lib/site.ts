@@ -1,6 +1,6 @@
 export const SITE_NAME = "Brew & Bloom";
 // Placeholder domain — replace with the real one before deploying (used for canonicals, sitemap, OG).
-export const SITE_URL = "https://www.brewandbloom.example";
+export const SITE_URL = "https://brew-and-bloom-wine.vercel.app/";
 export const SITE_DESCRIPTION =
   "Small-batch specialty coffee roasted every Tuesday. Single origins, espresso blends, brew gear, flexible subscriptions and three neighbourhood cafés.";
 export const CONTACT_EMAIL = "hello@brewandbloom.example";
