@@ -23,10 +23,4 @@ npm run build    # static site in out/
 - **About and FAQ:** `/about/`, `/faq/`
 - **Bag and checkout:** `/cart/`, `/checkout/`. The checkout is a demo: no payment is taken.
 
-## SEO
-
-Every page has its own title, description, canonical URL and Open Graph image. JSON-LD covers Organization, WebSite, Product, BreadcrumbList, ItemList, HowTo and FAQPage. There is also a sitemap, `robots.txt` and a web manifest.
-
-> Before you deploy, change `SITE_URL` in `src/lib/site.ts`. It is currently a placeholder domain.
-
 Photos come from Unsplash and are self-hosted in `public/images/`.
